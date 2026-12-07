@@ -1,0 +1,207 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Major;
+use Illuminate\Database\Seeder;
+
+class MajorSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $generalSubjects = [
+            ['code' => 'BINDO_X', 'name' => 'Bahasa Indonesia - X', 'hours' => 4],
+            ['code' => 'BINDO_XI', 'name' => 'Bahasa Indonesia - XI', 'hours' => 3],
+            ['code' => 'BINDO_XII', 'name' => 'Bahasa Indonesia - XII', 'hours' => 3],
+            ['code' => 'BING', 'name' => 'Bahasa Inggris', 'hours' => 4],
+            ['code' => 'INF_X', 'name' => 'Informatika', 'hours' => 4],
+            ['code' => 'MTK_X', 'name' => 'Matematika - X', 'hours' => 4],
+            ['code' => 'MTK_XI', 'name' => 'Matematika - XI', 'hours' => 3],
+            ['code' => 'MTK_XII', 'name' => 'Matematika - XII', 'hours' => 3],
+            ['code' => 'PABK', 'name' => 'Pendidikan Agama dan Budi Pekerti', 'hours' => 3],
+            ['code' => 'PJOK_X', 'name' => 'Pendidikan Jasmani, Olahraga dan Kesehatan - X', 'hours' => 3],
+            ['code' => 'PJOK_XI', 'name' => 'Pendidikan Jasmani, Olahraga dan Kesehatan - XI', 'hours' => 2],
+            ['code' => 'PP', 'name' => 'Pendidikan Pancasila', 'hours' => 2],
+        ];
+
+        $majors = [
+            [
+                'slug' => 'sistem-informasi-jaringan-dan-aplikasi',
+                'name' => 'Sistem Informasi, Jaringan dan Aplikasi',
+                'short_name' => 'SIJA',
+                'study_duration' => '4 tahun',
+                'tagline' => 'Rekayasa jaringan, cloud, keamanan siber, IoT, dan pengembangan aplikasi.',
+                'summary' => 'Program keahlian 4 tahun di bidang teknologi informasi yang mempelajari pengelolaan jaringan komputer, administrasi server, keamanan jaringan, Internet of Things (IoT), cloud computing, serta pengembangan aplikasi berbasis digital.',
+                'description' => "Sistem Informasi Jaringan dan Aplikasi (SIJA) di SMKN 9 Kota Bekasi merupakan program keahlian di bidang teknologi informasi yang mempelajari pengelolaan jaringan komputer, administrasi server, keamanan jaringan, Internet of Things (IoT), cloud computing, serta pengembangan aplikasi berbasis digital sesuai kebutuhan industri teknologi saat ini.\n\nPeserta didik SIJA dibekali kemampuan teori dan praktik agar mampu menjadi tenaga IT yang kompeten, kreatif, dan siap menghadapi perkembangan teknologi digital. Pembelajaran dilakukan berbasis proyek, praktik laboratorium, serta didukung kegiatan sertifikasi dan kompetisi di bidang teknologi informasi.\n\nMelalui pembelajaran yang inovatif dan berbasis teknologi, Konsentrasi Keahlian SIJA di SMKN 9 Kota Bekasi siap mencetak generasi muda yang unggul, profesional, dan mampu bersaing di era transformasi digital.",
+                'competencies' => [
+                    'Administrasi Sistem Jaringan',
+                    'Konfigurasi Router dan Mikrotik',
+                    'Instalasi dan Konfigurasi Server',
+                    'Keamanan Jaringan (Cyber Security)',
+                    'Cloud Computing',
+                    'Internet of Things (IoT)',
+                    'Pemrograman Dasar dan Pengembangan Aplikasi',
+                    'Virtualisasi dan Linux Server',
+                    'Fiber Optic / FTTX',
+                ],
+                'supporting_facilities' => [
+                    'Laboratorium komputer jaringan',
+                    'Perangkat router',
+                    'Peralatan praktik IoT',
+                    'Internet dan perangkat pembelajaran berbasis industri',
+                ],
+                'career_prospects' => [
+                    'Network Administrator',
+                    'IT Support',
+                    'System Administrator',
+                    'Teknisi Jaringan',
+                    'Cyber Security Junior',
+                    'Cloud Engineer Junior',
+                    'Programmer Pemula',
+                    'Technical Support',
+                    'Wirausaha di bidang teknologi informasi',
+                ],
+                'learning_focus' => 'Praktik berbasis kebutuhan industri, proyek lab jaringan dan data center, serta studi kasus nyata.',
+                'graduate_output' => 'Siap kerja, siap sertifikasi, siap berkompetisi di bidang IT, maupun melanjutkan pendidikan ke jenjang perguruan tinggi.',
+                'class_count' => 7,
+                'total_capacity' => 260,
+                'class_distribution' => [
+                    ['grade' => 'Tingkat 10', 'classes' => 2, 'capacity' => 80],
+                    ['grade' => 'Tingkat 11', 'classes' => 2, 'capacity' => 72],
+                    ['grade' => 'Tingkat 12', 'classes' => 1, 'capacity' => 36],
+                    ['grade' => 'Tingkat 13', 'classes' => 2, 'capacity' => 72],
+                ],
+                'special_subjects' => [
+                    ['code' => 'DPK_SIJA', 'name' => 'Dasar-dasar Program Keahlian Pengembangan Perangkat Lunak dan Gim', 'hours' => 12],
+                    ['code' => 'SIJA', 'name' => 'Sistem Informasi Jaringan dan Aplikasi', 'hours' => 18],
+                    ['code' => 'BING_XIII', 'name' => 'Bahasa Inggris - XIII', 'hours' => 6],
+                    ['code' => 'MTK_XIII', 'name' => 'Matematika - XIII', 'hours' => 3],
+                    ['code' => 'PJOK_XII_SIJA', 'name' => 'Pendidikan Jasmani, Olahraga dan Kesehatan - XII SIJA', 'hours' => 2],
+                ],
+                'general_subjects' => $generalSubjects,
+                'portal_url' => 'https://sija.smkn9kotabekasi.sch.id/',
+                'logo_path' => 'images/school/majors/sija.webp',
+                'cover_image_path' => 'images/school/facilities/lab-sija.webp',
+                'is_active' => true,
+                'sort_order' => 1,
+            ],
+            [
+                'slug' => 'desain-komunikasi-visual',
+                'name' => 'Desain Komunikasi Visual',
+                'short_name' => 'DKV',
+                'study_duration' => '3 tahun',
+                'tagline' => 'Desain grafis, ilustrasi, fotografi, videografi, dan produksi media digital kreatif.',
+                'summary' => 'Program keahlian 3 tahun yang membekali peserta didik dengan kemampuan di bidang desain grafis, multimedia, fotografi, videografi, ilustrasi, branding, hingga produksi media digital kreatif.',
+                'description' => "Desain Komunikasi Visual (DKV) di SMKN 9 Kota Bekasi merupakan program keahlian yang membekali peserta didik dengan kemampuan di bidang desain grafis, multimedia, fotografi, videografi, ilustrasi, branding, hingga produksi media digital kreatif sesuai kebutuhan dunia kerja dan industri kreatif saat ini.\n\nPeserta didik DKV dilatih untuk mampu menuangkan ide dan pesan komunikasi secara visual melalui berbagai media, baik cetak maupun digital. Proses pembelajaran dilakukan secara kreatif, inovatif, dan berbasis proyek sehingga siswa mampu menghasilkan karya yang estetis, komunikatif, dan profesional.\n\nKonsentrasi Keahlian DKV di SMKN 9 Kota Bekasi siap mencetak generasi kreatif, inovatif, dan kompeten yang mampu bersaing di dunia industri maupun melanjutkan pendidikan ke jenjang yang lebih tinggi.",
+                'competencies' => [
+                    'Desain Grafis',
+                    'Ilustrasi Digital',
+                    'Fotografi & Videografi',
+                    'Editing Foto dan Video',
+                    'Branding & Media Promosi',
+                    'Desain UI/UX Dasar',
+                    'Animasi Dasar',
+                    'Produksi Konten Media Sosial',
+                    'Percetakan & Publishing',
+                ],
+                'supporting_facilities' => [
+                    'Ruang Praktek Siswa DKV',
+                    'Laboratorium komputer multimedia',
+                    'Kamera foto dan video',
+                    'Studio mini produksi konten',
+                    'Perangkat desain industri kreatif',
+                ],
+                'career_prospects' => [
+                    'Graphic Designer',
+                    'Content Creator',
+                    'Editor Video',
+                    'Fotografer',
+                    'Illustrator',
+                    'Social Media Designer',
+                    'Freelancer Desain',
+                    'Creative Team',
+                    'Entrepreneur bidang kreatif',
+                ],
+                'learning_focus' => 'Praktik berbasis proyek kreatif, portofolio visual, fotografi, serta produksi media cetak dan digital.',
+                'graduate_output' => 'Siap berkarya di industri kreatif, studio desain, produksi konten digital, maupun berwirausaha mandiri.',
+                'class_count' => 9,
+                'total_capacity' => 336,
+                'class_distribution' => [
+                    ['grade' => 'Tingkat 10', 'classes' => 3, 'capacity' => 120],
+                    ['grade' => 'Tingkat 11', 'classes' => 3, 'capacity' => 108],
+                    ['grade' => 'Tingkat 12', 'classes' => 3, 'capacity' => 108],
+                ],
+                'special_subjects' => [
+                    ['code' => 'DPK_DKV', 'name' => 'Dasar-dasar Program Keahlian Desain Komunikasi Visual', 'hours' => 12],
+                    ['code' => 'DKV', 'name' => 'Desain Komunikasi Visual', 'hours' => 18],
+                ],
+                'general_subjects' => $generalSubjects,
+                'portal_url' => null,
+                'logo_path' => 'images/school/majors/dkv.webp',
+                'cover_image_path' => 'images/school/facilities/rps-dkv.webp',
+                'is_active' => true,
+                'sort_order' => 2,
+            ],
+            [
+                'slug' => 'layanan-perbankan',
+                'name' => 'Layanan Perbankan',
+                'short_name' => 'LPB',
+                'study_duration' => '3 tahun',
+                'tagline' => 'Operasional perbankan, literasi keuangan, akuntansi dasar, dan layanan nasabah.',
+                'summary' => 'Program keahlian 3 tahun yang mempersiapkan peserta didik menjadi tenaga profesional di bidang perbankan, keuangan, administrasi bisnis, dan pelayanan nasabah sesuai kebutuhan dunia usaha dan dunia industri.',
+                'description' => "Layanan Perbankan (LPB) di SMKN 9 Kota Bekasi merupakan program keahlian yang mempersiapkan peserta didik menjadi tenaga profesional di bidang perbankan, keuangan, administrasi bisnis, dan pelayanan nasabah sesuai kebutuhan dunia usaha dan dunia industri (DUDIKA).\n\nPeserta didik dibekali dengan pengetahuan serta keterampilan mengenai operasional perbankan, transaksi keuangan, administrasi perkantoran, pelayanan prima, hingga penggunaan teknologi digital dalam layanan keuangan modern. Pembelajaran dilaksanakan secara praktik dan berbasis industri agar siswa siap kerja, berintegritas, dan memiliki etika pelayanan yang baik.\n\nKonsentrasi Keahlian Layanan Perbankan di SMKN 9 Kota Bekasi siap mencetak lulusan yang profesional, disiplin, komunikatif, dan siap bersaing di dunia kerja maupun melanjutkan pendidikan ke jenjang yang lebih tinggi.",
+                'competencies' => [
+                    'Dasar-Dasar Perbankan',
+                    'Administrasi Keuangan',
+                    'Akuntansi Dasar',
+                    'Pelayanan Nasabah (Customer Service)',
+                    'Teller Perbankan',
+                    'Pengelolaan Dokumen dan Arsip',
+                    'Komunikasi Bisnis',
+                    'Etika Profesi dan Pelayanan Prima',
+                    'Penggunaan Aplikasi Perkantoran dan Keuangan Digital',
+                ],
+                'supporting_facilities' => [
+                    'Laboratorium perbankan',
+                    'Ruang praktik layanan nasabah',
+                    'Komputer administrasi perkantoran',
+                    'Simulasi transaksi perbankan',
+                    'Pembelajaran berbasis praktik industri',
+                ],
+                'career_prospects' => [
+                    'Teller Bank',
+                    'Customer Service Bank',
+                    'Staff Administrasi',
+                    'Staff Keuangan',
+                    'Kasir Profesional',
+                    'Front Office',
+                    'Administrasi Perkantoran',
+                    'Wirausaha di bidang jasa dan keuangan',
+                ],
+                'learning_focus' => 'Praktik operasional perbankan, pelayanan prima nasabah, akuntansi dasar, dan administrasi perkantoran modern.',
+                'graduate_output' => 'Siap kerja di lembaga keuangan, perbankan, perkantoran, maupun melanjutkan studi di bidang ekonomi dan bisnis.',
+                'class_count' => 9,
+                'total_capacity' => 336,
+                'class_distribution' => [
+                    ['grade' => 'Tingkat 10', 'classes' => 3, 'capacity' => 120],
+                    ['grade' => 'Tingkat 11', 'classes' => 3, 'capacity' => 108],
+                    ['grade' => 'Tingkat 12', 'classes' => 3, 'capacity' => 108],
+                ],
+                'special_subjects' => [
+                    ['code' => 'DPK_LPB', 'name' => 'Dasar-dasar Program Keahlian Akuntansi dan Keuangan Lembaga', 'hours' => 12],
+                    ['code' => 'LPB', 'name' => 'Layanan Perbankan', 'hours' => 18],
+                ],
+                'general_subjects' => $generalSubjects,
+                'portal_url' => null,
+                'logo_path' => 'images/school/majors/lpb.webp',
+                'cover_image_path' => 'images/school/hero-campus-1280.webp',
+                'is_active' => true,
+                'sort_order' => 3,
+            ],
+        ];
+
+        foreach ($majors as $major) {
+            Major::updateOrCreate(['slug' => $major['slug']], $major);
+        }
+    }
+}
